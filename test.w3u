@@ -1,33 +1,540 @@
-{
-  "name": "server dookeela",
-  "author": "dookeela Playlist",
-  "image": "https://linktr.ee/og/image/dookeela.jpg",
-  "groups": [
-    {
-      "name": "server dookeela",
-      "image": "https://linktr.ee/og/image/dookeela.jpg",
-      "stations": [
-        {
-    "name": "HBO",
-    "image": "https://dookeela4.live/uploads/1703686191.png",
-    "url": "https://dookeela4.live/live-tv/hbo",
-    "referer": "https://dookeela4.live/",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-    "info": "server dookeela",
-    "playInNatPlayer": true,
-    "desktop": true
-  },
-  {
-    "name": "xxx",
-    "image": "xxx",
-    "url": "xxx",
-    "referer": "https://dookeela4.live/",
-    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-    "info": "server dookeela",
-    "playInNatPlayer": true,
-    "desktop": true
-}
-      ]
-    }
-  ]
-}
+#EXTM3U url-tvg="https://www.open-epg.com/files/thailand.xml"
+#EXTM3U x-tvg-url="https://github.com/akkradet/epg/raw/refs/heads/main/guide.xml"
+
+#EXTINF:-1 tvg-chno="2" tvg-id="NBT 2 HD.th" embyid="1297626" tvg-logo="https://cms.dmpcdn.com/livetv/2023/10/02/4a2afc60-60f1-11ee-a78e-f70ba0052fab_webp_original.webp" group-title="รายการทีวีดิจิตอล",NBT HD
+#NUNGFREEPROP:license_type=nungfreekey
+https://thangap.ddns.net/api/livetv/LY2j6Pyxbla/playlist.m3u8?token=UisLNOJbBjBC8zna
+
+#EXTINF:-1 tvg-chno="3" tvg-id="TPBS.th" embyid="1297627" tvg-logo="https://cms.dmpcdn.com/livetv/2023/09/15/ab170410-5377-11ee-8e1b-194edbb69638_webp_original.webp" group-title="รายการทีวีดิจิตอล",ThaiPBS HD
+#NUNGFREEPROP:license_type=nungfreekey
+https://thangap.ddns.net/api/livetv/QRP2K658b7G/playlist.m3u8?token=UisLNOJbBjBC8zna
+
+#EXTINF:-1 tvg-chno="5" tvg-id="CH5 HD.th" embyid="1297628" tvg-logo="https://cms.dmpcdn.com/livetv/2023/07/18/7e060a10-2515-11ee-864f-a52221dad038_webp_original.webp" group-title="รายการทีวีดิจิตอล",CH5 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/105.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=87db4361f7894655a4656e9c8b935a02:b025a4b950df41158a87cfc8d6f2ac34
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/5/5.mpd
+
+#EXTINF:-1 tvg-chno="7" tvg-id="T Sports 7.th" tvg-id="TSports7.th" embyid="1297629" tvg-logo="https://cms.dmpcdn.com/livetv/2022/02/10/e00c0e00-8a3c-11ec-8f9e-831d2ccecc69_webp_original.webp" group-title="รายการทีวีดิจิตอล",T Sports 7
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6187523f92b9475bb5b192f70cef1342:5119311f482144d58dacabc5bc1fa4ba
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/7/7.mpd
+
+#EXTINF:-1 tvg-chno="8" tvg-id="CH8.th" embyid="1297630" tvg-logo="https://cms.dmpcdn.com/livetv/2026/02/27/27350760-13ae-11f1-b8cb-95cb418dab77_webp_original.webp" group-title="รายการทีวีดิจิตอล",CH8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4a0a9dd380b4409c8dad910691283a0d:1447c104caa244d9a367549534e0b807
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/27/27.mpd
+
+#EXTINF:-1 tvg-chno="10" tvg-id="TPTV.th" embyid="1297631" tvg-logo="https://gigatv.3bbtv.co.th/wp-content/themes/changwattana/assets/channel/10.png" group-title="รายการทีวีดิจิตอล", TPTV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5da46688fd1e4ed5b085a12519b9dc4e:fd07bcf33823447180f53f6540f74ccb
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/10/10.mpd
+
+#EXTINF:-1 tvg-chno="16" tvg-id="TNN.th" embyid="1297632" tvg-logo="https://cms.dmpcdn.com/livetv/2023/10/02/75023d90-60f1-11ee-935a-5d4eba985103_webp_original.webp" group-title="รายการทีวีดิจิตอล",TNN16
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th/
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001122&querytype=2
+
+#EXTINF:-1 tvg-chno="16" tvg-id="TNN.th" embyid="1297632" tvg-logo="https://cms.dmpcdn.com/livetv/2023/10/02/75023d90-60f1-11ee-935a-5d4eba985103_webp_original.webp" group-title="รายการทีวีดิจิตอล",TNN16
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9ebedc957e934d2b9023e4e60b97af73:7bcb4363df74457bbafedec1a864e6b6
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/16/16.mpd
+
+#EXTINF:-1 tvg-chno="22" tvg-id="Nation TV.th" embyid="1297633" tvg-logo="https://cms.dmpcdn.com/livetv/2023/09/09/9c6f59c0-4ebe-11ee-99a7-832609069236_webp_original.webp" tvg-url="https://github.com/akkradet/epg/raw/refs/heads/main/guide.xml" group-title="รายการทีวีดิจิตอล",NationTV
+#NUNGFREEPROP:license_type=nungfreekey
+https://thangap.ddns.net/api/livetv/zMLBpX7AWmk/playlist.m3u8?token=UisLNOJbBjBC8zna
+
+#EXTINF:-1 tvg-chno="23" tvg-id="Workpoint TV.th" embyid="1297634" tvg-logo="https://cms.dmpcdn.com/livetv/2023/11/17/2a1de990-852d-11ee-bf98-41acc8fd04fc_webp_original.webp" group-title="รายการทีวีดิจิตอล",Workpoint 23
+#NUNGFREEPROP:license_type=nungfreekey
+https://thangap.ddns.net/23afreeca.m3u8
+#https://thangap.ddns.net/api/wp23.m3u8?token=UisLNOJbBjBC8zna
+
+#EXTINF:-1 tvg-chno="24" tvg-id="True 4 U.th" embyid="1297635" tvg-logo="https://cms.dmpcdn.com/livetv/2023/09/15/84504210-5377-11ee-aaa1-7d584d8ca7a4_webp_original.webp" group-title="รายการทีวีดิจิตอล",True4U
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4eabd5db684248a98c5124fbb0687bde:d2f7a6f45b3c48678ca69c91d7823c25
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/24/24.mpd
+
+
+#EXTINF:-1 tvg-chno="25" tvg-id="GMM25.th" embyid="1297636" tvg-logo="https://cms.dmpcdn.com/livetv/2020/11/19/ed873d50-2a22-11eb-bed4-0972e345f90c_original.png" group-title="รายการทีวีดิจิตอล",GMM25
+#NUNGFREEPROP:license_type=nungfreekey
+https://thangap.ddns.net/api/ch/25/one.m3u8?token=UisLNOJbBjBC8zna
+
+#EXTINF:-1 tvg-chno="29" tvg-id="MONO.th" embyid="1297637" tvg-logo="https://cms.dmpcdn.com/livetv/2026/05/27/63d2e530-5999-11f1-9eae-09fe801bd2a9_webp_original.webp" group-title="รายการทีวีดิจิตอล",MONO29 HD
+https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
+
+#EXTINF:-1 tvg-chno="129" tvg-id="MONO29 Plus.th" embyid="1297638" tvg-logo="https://gigatv.3bbtv.co.th/wp-content/themes/changwattana/assets/channel/109.png" group-title="รายการทีวีดิจิตอล", MonoPlus HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=072eeb02f6744f838fcc8f0ef36b312e:b797c12f2dd64728aae23fd3c8ef275c
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/109/109.mpd
+
+#EXTINF:-1 tvg-chno="30" tvg-id="MCOT HD.th" embyid="1297639" tvg-logo="https://cms.dmpcdn.com/livetv/2023/09/09/9cc40970-4ebe-11ee-9801-97f95b5eed9a_webp_original.webp" group-title="รายการทีวีดิจิตอล",MCOT HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=edef8ba979d64acea3c827dcd51d21ed:1c9f0222e49da66fc785376c0645d86d
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/30/30.mpd
+
+#EXTINF:-1 tvg-chno="31" tvg-id="ONE 31 HD.th" embyid="1297640" tvg-logo="https://cms.dmpcdn.com/livetv/2019/01/16/396384be-35dc-4d11-bf04-06c9546ec7bc.png" group-title="รายการทีวีดิจิตอล",ONE31
+#NUNGFREEPROP:license_type=nungfreekey
+https://thangap.ddns.net/api/ch/31/one.m3u8?token=UisLNOJbBjBC8zna
+
+#EXTINF:-1 tvg-chno="32" tvg-id="Thairath TV HD.th" embyid="1297641" tvg-logo="https://cms.dmpcdn.com/livetv/2024/07/18/848915e0-44e9-11ef-9e86-a13521bc09bd_webp_original.webp" group-title="รายการทีวีดิจิตอล",ThairathTV HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4b2bff3e598043cfaf949305e3d153fa:545df84ff4c54af6b5385516e0f65956
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/32/32.mpd
+
+#EXTINF:-1 tvg-chno="33" tvg-id="3HD.th" embyid="1297642" tvg-logo="https://cms.dmpcdn.com/livetv/2023/07/24/5ff3e270-29cc-11ee-b2f4-e9de482d866e_webp_original.webp" group-title="รายการทีวีดิจิตอล",CH3 HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9d76aea451d441a4913d4d70c4e586ab:051027a6ff54494b949ba792928e9008
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/33/33.mpd
+
+#EXTINF:-1 tvg-chno="34" tvg-id="AmarinTV HD.th" embyid="1297643" tvg-logo="https://cms.dmpcdn.com/livetv/2024/07/23/5e86fbc0-48c0-11ef-9fca-d9696b8af2b7_webp_original.webp" group-title="รายการทีวีดิจิตอล",AmarinTV HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b898bb9530b4b0a97e444d1e1f8960e:dab1a7c035d94287ac64417ef809ed3b
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/34/34.mpd
+
+#EXTINF:-1 tvg-chno="35" tvg-id="CH7 HD.th" embyid="1297644" tvg-logo="https://cms.dmpcdn.com/livetv/2023/07/19/212d15e0-25e7-11ee-bfc1-85e95548413c_webp_original.webp" group-title="รายการทีวีดิจิตอล",CH7 HD
+https://live-cdn.ch7.com/out/v1/eafeb02c55b64a15b278b1e66c7fc776/playlist_9.m3u8
+
+#EXTINF:-1 tvg-chno="36" tvg-id="PPTV HD.th" embyid="1297645" tvg-logo="https://cms.dmpcdn.com/livetv/2024/06/26/48fb8a90-338b-11ef-a958-ed31043c43a3_webp_original.webp" group-title="รายการทีวีดิจิตอล",PPTV HD
+#NUNGFREEPROP:license_type=nungfreekey
+https://thangap.ddns.net/api/livetv/QNBwOpdaxpQ/playlist.m3u8?token=UisLNOJbBjBC8zna
+
+#EXTINF:-1 tvg-chno="39" tvg-id="TOP News.th" embyid="1297646" tvg-logo="https://cms.dmpcdn.com/livetv/2025/06/19/cab7bcc0-4cc6-11f0-b437-536ba535ba63_webp_original.webp" tvg-url="https://github.com/akkradet/epg/raw/refs/heads/main/guide.xml" group-title="รายการทีวีดิจิตอล",TopNews HD
+http://live.topnews.co.th/hls/topnews_a_FHD1080.m3u8
+
+#EXTINF:-1 tvg-chno="103" tvg-id="HBO.th" embyid="1297647" tvg-logo="https://3bbtv.co.th/wp-content/themes/changwattana/img/channel/new2022/logohbo.png"group-title="รายการทีวีดิจิตอล", HBO HD
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001044&querytype=2
+
+#EXTINF:-1 tvg-chno="104" tvg-id="HBO Signature.th" embyid="1297648" tvg-logo="https://3bbtv.co.th/wp-content/themes/changwattana/img/channel/new2022/HBOSignature.png" group-title="รายการทีวีดิจิตอล", HBO Signature
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001021&querytype=2
+
+#EXTINF:-1 tvg-chno="105" tvg-id="HBO Hits.th" embyid="1297649" tvg-logo="https://3bbtv.co.th/wp-content/themes/changwattana/img/channel/new2022/hbohit.png"group-title="รายการทีวีดิจิตอล", HBO Hits
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001091&querytype=2
+
+#EXTINF:-1 tvg-chno="106" tvg-id="HBO Family.th" embyid="1297650" tvg-logo="https://3bbtv.co.th/wp-content/themes/changwattana/img/channel/new2022/family.png" group-title="รายการทีวีดิจิตอล", HBO Family
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=07b138f30ad3441ca5a2f476e550af25:826ee4deef4b45cfafd5f79a591b15c6
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/106/106.mpd
+
+#EXTINF:-1 tvg-chno="107" tvg-id="CINEMAX.th" embyid="1297651" tvg-logo="https://3bbtv.co.th/wp-content/themes/changwattana/img/channel/new2022/Cinemax.png" group-title="รายการทีวีดิจิตอล",Cinemax
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f48caba466394e93b50780f21798787a:9a074a10db4342e7937076b3e52f6029
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
+
+#EXTINF:-1 tvg-chno="108" tvg-id="Cartoon Network.th" embyid="1297652" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThOizJUNYWqb5OghWnAD6DFkBPdf8auFXfLQ&usqp=CAU" group-title="รายการทีวีดิจิตอล",Cartoon Network
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f140b94c73ab4ef5b96da7f49afb1154:85e4ef232c6e460f888eb20f651d66e3
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/301/301.mpd
+
+#EXTINF:-1 tvg-chno="109" tvg-id="Cartoonito.th" embyid="1297653" tvg-logo="https://upload.wikimedia.org/wikipedia/it/f/f0/Cartoonito_Logo_2017.png" group-title="รายการทีวีดิจิตอล",Cartoonito
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ad2371259d34404cb89d54a4dc88dcd3:1ba155e345c4456ba891cbee9b3e1c4c
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/302/302.mpd
+
+#EXTINF:-1 tvg-chno="110" tvg-id="Nickelodeon.th" embyid="1297654" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/Nickelodeon.png" group-title="รายการทีวีดิจิตอล",Nickelodeon
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9130a6448a74430794d355b48b56a64c:c2f4d3288cdb43cf81e519ceb414dd6f
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/303/303.mpd
+
+#EXTINF:-1 tvg-chno="111" tvg-id="Nick Jr..th" embyid="1297655" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/05/Nick_Jr.logo.png" group-title="รายการทีวีดิจิตอล",Nick Junior
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=641c3f0e676d49d18c2082e093380e69:e06f3a2e327643249c3831ab199c4015
+https://cco-streamer1.cdn.3bbtv.com:8443/3bb/live/304/304.mpd
+
+#EXTINF:-1 tvg-chno="112" tvg-id="Boomerang (Thai).th" embyid="1297656" tvg-logo="https://img5.pic.in.th/file/secure-sv1/oie_11392757Hgta43.png" group-title="รายการทีวีดิจิตอล", Boomerang
+https://thangap.ddns.net/api/livetv/5PKobQk5gLOP/playlist.m3u8?token=UisLNOJbBjBC8zna
+
+#EXTINF:-1 tvg-chno="113" tvg-id="" embyid="1297657" tvg-logo="https://dookeela.live/uploads/1719206155.png" group-title="รายการทีวีดิจิตอล", True X-zyte
+https://thangap.ddns.net/api/iptv2/116072/playlist.m3u8?token=UisLNOJbBjBC8zna
+
+#EXTINF:-1 tvg-chno="114" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418201633AXN.jpg" group-title="รายการทีวีดิจิตอล", AXN
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=2650
+
+
+
+
+
+####สารคดี####
+
+#EXTINF:-1 tvg-chno="170" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20250716135206006737.jpg" group-title="สารคดี", Discovery 1
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001187&queryType=2
+
+#EXTINF:-1 tvg-chno="171" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418210226Discovery.jpg" group-title="สารคดี", Discovery 2
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=1546
+
+#EXTINF:-1 tvg-chno="172" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418210246TLC.jpg" group-title="สารคดี", TLC
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=1496
+
+#EXTINF:-1 tvg-chno="173" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1795466385_ddcc74d3f2e996d641e9.png" group-title="สารคดี", ทรูปลูกปัญญา
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=996
+
+#EXTINF:-1 tvg-chno="174" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418211325KhongDeeThailand.jpg" group-title="สารคดี", ของดีประเทศไทย
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=716
+
+#EXTINF:-1 tvg-chno="175" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418211345Thainess.jpg" group-title="สารคดี", ไทยเนส
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=715
+
+#EXTINF:-1 tvg-chno="176" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20241102164752%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%93%E0%B8%A3%E0%B8%9B%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1.jpg" group-title="สารคดี", สามเณร
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=711
+
+#EXTINF:-1 tvg-chno="177" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418211432AnimalShow.jpg" group-title="สารคดี", Animal Show
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=710
+
+#EXTINF:-1 tvg-chno="178" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418211443SamRujLok.jpg" group-title="สารคดี", สำรวจโลก
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=563
+
+#EXTINF:-1 tvg-chno="179" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418211345Thainess.jpg" group-title="สารคดี", MySci
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=555
+
+
+
+
+#### sport ####
+
+#EXTINF:-1 tvg-chno="" tvg-id="201" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638366_8098cef8d3f4a00d7b7d.jpg" group-title="sport", Monomax 1 God
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=82290
+
+#EXTINF:-1 tvg-chno="" tvg-id="202" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638378_08bb9ed4705671d03b58.jpg" group-title="sport", Monomax 2 God
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=82079
+
+#EXTINF:-1 tvg-chno="" tvg-id="203" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638396_c4abaa773c2224e6cbb5.jpg" group-title="sport", Monomax 3 God
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=82044
+
+#EXTINF:-1 tvg-chno="" tvg-id="204" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638414_15031f739d30dbe67156.jpg" group-title="sport", Monomax 4 God
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=81912
+
+#EXTINF:-1 tvg-chno="" tvg-id="205" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638431_3f99efd1c2172c31fb7b.jpg" group-title="sport", Monomax 5 God
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=81779
+
+#EXTINF:-1 tvg-chno="" tvg-id="206" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638450_b01f29df43a4a2434267.jpg" group-title="sport", Monomax 6 God
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=81741
+
+#EXTINF:-1 tvg-chno="" tvg-id="207" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638462_dc7b807e2491f3fdf20e.jpg" group-title="sport", Monomax 7 God
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=81639
+
+#EXTINF:-1 tvg-chno="" tvg-id="208" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638475_30f5187a5f9fecb40a03.jpg" group-title="sport", Monomax 8 God
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=81611
+
+#EXTINF:-1 tvg-chno="251" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418192615Bein1.jpg" group-title="sport", Bein 1
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=7424
+#EXTINF:-1 tvg-chno="252" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418192624Bein2.jpg" group-title="sport", Bein 2
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=7423
+#EXTINF:-1 tvg-chno="253" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418192653Bein3.jpg" group-title="sport", Bein 3
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=7422
+#EXTINF:-1 tvg-chno="254" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418192706Bein4.jpg" group-title="sport", Bein 4
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=7421
+#EXTINF:-1 tvg-chno="255" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418192717Bein5.jpg" group-title="sport", Bein 5
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=7420
+#EXTINF:-1 tvg-chno="256" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418192728Bein6.jpg" group-title="sport", Bein 6
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=7419
+#EXTINF:-1 tvg-chno="257" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418195754Bein7.jpg" group-title="sport", Bein 7
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=7418
+#EXTINF:-1 tvg-chno="258" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240831143535Bein8.jpg" group-title="sport", Bein 8
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=7417
+#EXTINF:-1 tvg-chno="259" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240831143312Bein9.jpg" group-title="sport", Bein 9
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=7416
+#EXTINF:-1 tvg-chno="260" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240831143640Bein10.jpg" group-title="sport", Bein 10
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=7415
+
+#EXTINF:-1 tvg-chno="261" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1773406615_8a171eb7717620c0610d.jpg" group-title="sport", Bgsport 1
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=1260
+#EXTINF:-1 tvg-chno="262" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1773406636_4cbce03dfdfc4be64d34.jpg" group-title="sport", Bgsport 2
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=1259
+#EXTINF:-1 tvg-chno="263" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1773406652_9c20feaa48661cb1979c.jpg" group-title="sport", Bgsport 3
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=1258
+#EXTINF:-1 tvg-chno="264" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1773406711_c80e7195ee41974a7013.jpg" group-title="sport", Bgsport 4
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=1257
+#EXTINF:-1 tvg-chno="265" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1789622830_2fc2b8d9447b89da6cce.jpg" group-title="sport", Bgsport 5
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=1256
+#EXTINF:-1 tvg-chno="265" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1789622885_d344c2e0108429bd36b4.jpg" group-title="sport", Bgsport 6
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=1255
+
+#EXTINF:-1 tvg-chno="271" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418192933TrueSport1.jpg" group-title="sport", True Sport 1
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=2892
+
+#EXTINF:-1 tvg-chno="272" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418192951TrueSport2.jpg" group-title="sport", True Sport 2
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=2891
+
+#EXTINF:-1 tvg-chno="273" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418193002TrueSport3.jpg" group-title="sport", True Sport 3
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=2890
+
+#EXTINF:-1 tvg-chno="275" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418193030TrueSport5.jpg" group-title="sport", True Sport 5
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=2888
+
+#EXTINF:-1 tvg-chno="277" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418193050TrueSport7.jpg" group-title="sport", True Sport 7
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=2829
+
+#EXTINF:-1 tvg-chno="" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1775887283_c8bc2f4f2440145c762e.jpg" group-title="sport", Golf+
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=7203
+
+#EXTINF:-1 tvg-chno="" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1763214923_5a4895ab322d4b9daf31.jpg" group-title="sport", One Champ
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=81433
+
+#EXTINF:-1 tvg-chno="" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1763214923_5a4895ab322d4b9daf31.jpg" group-title="sport", One Lumpinee
+http://sorvip.3bbddns.com:38671/stream-proxy/stream/inw/onelumpinee/master.m3u8
+
+#EXTINF:-1 tvg-chno="" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1786011158_61d9e0ccbf064d071ba0.jpg" group-title="sport", NFL
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=1665
+
+#EXTINF:-1 tvg-chno="" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418193113Tennis.jpg" group-title="sport", True Tennis
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=2101
+
+#EXTINF:-1 tvg-chno="281" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418193126SPOTV.jpg" group-title="sport", SPOTV 1
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=2027
+
+#EXTINF:-1 tvg-chno="282" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/20240418193135SPOTV2.jpg" group-title="sport", SPOTV 2
+https://thangap.ddns.net/nungweb/tv/playlist.m3u8?id=2023
+
+#### sport ตี๋888####
+#EXTINF:-1 tvg-chno="" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638366_8098cef8d3f4a00d7b7d.jpg" group-title="ตี๋888 sport", Monomax 1
+http://sorvip.3bbddns.com:38671/stream-proxy/stream/monomax/monomax1/master.m3u8
+
+#EXTINF:-1 tvg-chno="" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638378_08bb9ed4705671d03b58.jpg" group-title="ตี๋888 sport", Monomax 2
+http://sorvip.3bbddns.com:38671/stream-proxy/stream/monomax/monomax2/master.m3u8
+
+#EXTINF:-1 tvg-chno="" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638396_c4abaa773c2224e6cbb5.jpg" group-title="ตี๋888 sport", Monomax 3
+http://sorvip.3bbddns.com:38671/stream-proxy/stream/monomax/monomax3/master.m3u8
+
+#EXTINF:-1 tvg-chno="" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638414_15031f739d30dbe67156.jpg" group-title="ตี๋888 sport", Monomax 4
+http://sorvip.3bbddns.com:38671/stream-proxy/stream/monomax/monomax4/master.m3u8
+
+#EXTINF:-1 tvg-chno="" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638431_3f99efd1c2172c31fb7b.jpg" group-title="ตี๋888 sport", Monomax 5
+http://sorvip.3bbddns.com:38671/stream-proxy/stream/monomax/monomax5/master.m3u8
+
+#EXTINF:-1 tvg-chno="" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638450_b01f29df43a4a2434267.jpg" group-title="ตี๋888 sport", Monomax 6
+http://sorvip.3bbddns.com:38671/stream-proxy/stream/monomax/monomax6/master.m3u8
+
+#EXTINF:-1 tvg-chno="" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638462_dc7b807e2491f3fdf20e.jpg" group-title="ตี๋888 sport", Monomax 7
+http://sorvip.3bbddns.com:38671/stream-proxy/stream/monomax/monomax7/master.m3u8
+
+#EXTINF:-1 tvg-chno="" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638475_30f5187a5f9fecb40a03.jpg" group-title="ตี๋888 sport", Monomax 8
+http://sorvip.3bbddns.com:38671/stream-proxy/stream/monomax/monomax8/master.m3u8
+
+#EXTINF:-1 tvg-chno="" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638475_30f5187a5f9fecb40a03.jpg" group-title="ตี๋888 sport", Monomax 9
+http://sorvip.3bbddns.com:38671/stream-proxy/stream/monomax/monomax9/master.m3u8
+
+#EXTINF:-1 tvg-chno="" tvg-id="" embyid="" tvg-logo="https://www.fileinwtv.site/postor/1784638475_30f5187a5f9fecb40a03.jpg" group-title="ตี๋888 sport", Monomax 10
+http://sorvip.3bbddns.com:38671/stream-proxy/stream/monomax/monomax10/master.m3u8
+
+#EXTINF:-1 tvg-id="bein1" tvg-name="BeIN Sports 1" tvg-logo="http://sorvip.3bbddns.com:38671/iptv-logo/TrueBein1.png" group-title="ตี๋888 sport",BeIN Sports 1 True
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
+http://sorvip.3bbddns.com:38671/stream-proxy/stream/inw/bein1true/master.m3u8
+
+#EXTINF:-1 tvg-id="bein2" tvg-name="BeIN Sports 2" tvg-logo="http://sorvip.3bbddns.com:38671/iptv-logo/TrueBein2.png" group-title="ตี๋888 sport",BeIN Sports 2 True
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
+http://sorvip.3bbddns.com:38671/stream-proxy/stream/inw/bein2true/master.m3u8
+
+#EXTINF:-1 tvg-id="bein3" tvg-name="BeIN Sports 3" tvg-logo="http://sorvip.3bbddns.com:38671/iptv-logo/TrueBein3.png" group-title="ตี๋888 sport",BeIN Sports 3 True
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
+http://sorvip.3bbddns.com:38671/stream-proxy/stream/inw/bein3true/master.m3u8
+
+#EXTINF:-1 tvg-id="bein3" tvg-name="BeIN Sports 3" tvg-logo="http://sorvip.3bbddns.com:38671/iptv-logo/TrueBein4.png" group-title="ตี๋888 sport",BeIN Sports 4 True
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
+http://sorvip.3bbddns.com:38671/stream-proxy/stream/truevisions/bein4/master.m3u8
+
+######### Ais Playsports##########
+
+#EXTINF:-1 tvg-chno="651" embyid="" tvg-logo="https://bkk-a.play-rfcdn.ais.th/iptvepg/images/poster/20261116092834088602.png" group-title="ไทยลีก", ไทยลีก1 651
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002041&queryType=2
+
+#EXTINF:-1 tvg-chno="652" embyid="" tvg-logo="https://bkk-a.play-rfcdn.ais.th/iptvepg/images/poster/20261116092834088602.png" group-title="ไทยลีก", ไทยลีก1-2 652
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002052&queryType=2
+
+#EXTINF:-1 tvg-chno="653" embyid="" tvg-logo="https://bkk-a.play-rfcdn.ais.th/iptvepg/images/poster/20261116092834088602.png" group-title="ไทยลีก", ไทยลีก1 653
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002091&queryType=2
+
+#EXTINF:-1 tvg-chno="654" embyid="" tvg-logo="https://bkk-a.play-rfcdn.ais.th/iptvepg/images/poster/20261116092834088602.png" group-title="ไทยลีก", ไทยลีก1 654
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002092&queryType=2
+
+#EXTINF:-1 tvg-chno="655" embyid="" tvg-logo="https://bkk-a.play-rfcdn.ais.th/iptvepg/images/poster/20261116092834088602.png" group-title="ไทยลีก", ไทยลีก1 655
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002093&queryType=2
+
+#EXTINF:-1 tvg-chno="656" embyid="" tvg-logo="https://bkk-a.play-rfcdn.ais.th/iptvepg/images/poster/20261116093239088603.png" group-title="ไทยลีก", ไทยลีก2 656
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002094&queryType=2
+
+#EXTINF:-1 tvg-chno="657" embyid="" tvg-logo="https://bkk-a.play-rfcdn.ais.th/iptvepg/images/poster/20261116093239088603.png" group-title="ไทยลีก", ไทยลีก2 657
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002095&queryType=2
+
+#EXTINF:-1 tvg-chno="658" embyid="" tvg-logo="https://bkk-a.play-rfcdn.ais.th/iptvepg/images/poster/20261116093239088603.png" group-title="ไทยลีก", ไทยลีก2 658
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002096&queryType=2
+
+#EXTINF:-1 tvg-chno="659" embyid="" tvg-logo="https://bkk-a.play-rfcdn.ais.th/iptvepg/images/poster/20261116093239088603.png" group-title="ไทยลีก", ไทยลีก2 659
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002097&queryType=2
+
+#EXTINF:-1 tvg-chno="660" embyid="" tvg-logo="https://bkk-a.play-rfcdn.ais.th/iptvepg/images/poster/20261116093239088603.png" group-title="ไทยลีก", ไทยลีก2 660
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002098&queryType=2
+
+
+######### Ais Playsports##########
+
+#EXTINF:-1 tvg-chno="401" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250820134447018596.png" group-title="ais Sport", PlaySport 1 ไทยลีก
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002041&queryType=2
+
+#EXTINF:-1 tvg-chno="402" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250820134510018921.png" group-title="ais Sport", PlaySport 2 ไทยลีก
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002052&queryType=2
+
+#EXTINF:-1 tvg-chno="403" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250820134307018922.png" group-title="ais Sport", PlaySport 3 ไทยลีก
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002091&queryType=2
+
+#EXTINF:-1 tvg-chno="441" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20260422135014049847.png" group-title="ais Sport", PlaySport 41
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002261&queryType=2
+
+#EXTINF:-1 tvg-chno="451" embyid="1298361" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250820084603019566.png" group-title="ais Sport", PlaySport 51 NFL
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002191&queryType=2
+
+#EXTINF:-1 tvg-chno="452" embyid="1298362" tvg-logo="https://6395online.com:8443/logotv/monomax/PLAYSPORTS52.png" group-title="ais Sport", PlaySport 52
+#EXTVLCOPT:http-referrer=https://atmflix.live/
+https://thangap.ddns.net/atv/playlist.m3u8?ch=playsports52
+
+#EXTINF:-1 tvg-chno="453" embyid="1298363" tvg-logo="https://6395online.com:8443/logotv/monomax/PLAYSPORTS53.png" group-title="ais Sport", PlaySport 53
+#EXTVLCOPT:http-referrer=https://atmflix.live/
+https://thangap.ddns.net/atv/playlist.m3u8?ch=playsports53
+
+#EXTINF:-1 tvg-chno="455" embyid="1298364" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20251001131957025352.png" group-title="ais Sport", PlaySport 55 NBA
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002401&queryType=2
+
+#EXTINF:-1 tvg-chno="456" embyid="1298365" tvg-logo="" group-title="ais Sport", PlaySport 56
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002642&queryType=2
+
+#EXTINF:-1 tvg-chno="457" embyid="1298366" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20260506151431051870.png" group-title="ais Sport", PlaySport 57
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002643&queryType=2
+
+#EXTINF:-1 tvg-chno="458" embyid="1298382" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20260506151504051971.png" group-title="ais Sport", PlaySport 58
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002644&queryType=2
+
+#EXTINF:-1 tvg-chno="461" embyid="1297678" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20251226102333034473.png" group-title="ais Sport", PlaySport 61 PGA
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002511&queryType=2
+
+#EXTINF:-1 tvg-chno="462" embyid="1297679" tvg-logo="" group-title="ais Sport", PlaySport 62
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002521&queryType=2
+
+#EXTINF:-1 tvg-chno="463" embyid="1297680" tvg-logo="" group-title="ais Sport", PlaySport 63
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002522&queryType=2
+
+#EXTINF:-1 tvg-chno="464" embyid="1297680" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20251226191646034596.png" group-title="ais Sport", PlaySport 64
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=cch0000000000100002523&queryType=2
+
+#EXTINF:-1 tvg-chno="465" embyid="" tvg-logo="" group-title="ais Sport", PlaySport 65
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=cch0000000000100002524&queryType=2
+
+#EXTINF:-1 tvg-chno="466" embyid="1297680" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20251226191646034596.png" group-title="ais Sport", PlaySport 66
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002525&queryType=2
+
+#EXTINF:-1 tvg-chno="469" embyid="1297680" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20251226191916034600.png" group-title="ais Sport", PlaySport 69
+#EXTVLCOPT:http-referrer=https://atmflix.live/
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002528&queryType=2
+
+#EXTINF:-1 tvg-chno="471" embyid="1297681" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20260106094208034571.png" group-title="ais Sport", PlaySport 71 ATP
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002530&queryType=2
+
+#EXTINF:-1 tvg-chno="472" embyid="1297682" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20260106094343034572.png" group-title="ais Sport", PlaySport 72
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002531&queryType=2
+
+#EXTINF:-1 tvg-chno="473" embyid="1297683" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20260106094531034573.png" group-title="ais Sport", PlaySport 73
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002532&queryType=2
+
+#EXTINF:-1 tvg-chno="474" embyid="1297684" tvg-logo="" group-title="ais Sport", PlaySport 74
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/atv/playlist.m3u8?ch=playsports74
+
+#EXTINF:-1 tvg-chno="475" embyid="1297685" tvg-logo="" group-title="ais Sport", PlaySport 75
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/atv/playlist.m3u8?ch=playsports75
+
+#EXTINF:-1 tvg-chno="490" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20260629121703060032.png" group-title="ais Sport", PlaySport 90
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002701&queryType=2
+
+
+######### Ais News ##########
+
+#EXTINF:-1 tvg-chno="601" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133554006699.png" group-title="ais news", CNN
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001237&queryType=2
+
+#EXTINF:-1 tvg-chno="602" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133317006529.png" group-title="ais news", BBC News
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001151&queryType=2
+
+#EXTINF:-1 tvg-chno="603" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250717150825012452.png" group-title="ais news", Fox News
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001841&queryType=2
+
+#EXTINF:-1 tvg-chno="604" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250717155016016166.png" group-title="ais news", Fox Business
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002011&queryType=2
+
+#EXTINF:-1 tvg-chno="605" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250717155818016167.png" group-title="ais news", Bloomberg
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001992&queryType=2
+
+#EXTINF:-1 tvg-chno="607" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133541006698.png" group-title="ais news", CNA
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001244&queryType=2
+
+#EXTINF:-1 tvg-chno="608" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133402006696.png" group-title="ais news", NHK World
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001238&queryType=2
+
+#EXTINF:-1 tvg-chno="609" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133402006696.png" group-title="ais news", CCTV4
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100002041&queryType=2
+
+#EXTINF:-1 tvg-chno="610" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133441006695.png" group-title="ais news", CGTN
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001354&queryType=2
+
+#EXTINF:-1 tvg-chno="611" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133745006694.png" group-title="ais news", TVBS
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001355&queryType=2
+
+#EXTINF:-1 tvg-chno="612" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716102854006504.png" group-title="ais news", Aljazeera
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001351&queryType=2
+
+#EXTINF:-1 tvg-chno="613" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133733006693.png" group-title="ais news", Russia Channel
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001352&queryType=2
+
+#EXTINF:-1 tvg-chno="614" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133612006593.png" group-title="ais news", DW
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001903&queryType=2
+
+#EXTINF:-1 tvg-chno="615" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716205543006603.png" group-title="ais news", Euronews
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001905&queryType=2
+
+#EXTINF:-1 tvg-chno="616" tvg-logo="https://tr.play-rfcdn.ais.th:443/iptvepg/images/poster/20250716133655006692.png" group-title="ais news", France 24
+#EXTVLCOPT:http-referrer=https://aisplay.ais.th
+https://thangap.ddns.net/ais/playlist.mpd?ch=ch0000000000100001357&queryType=2
+
