@@ -1,11 +1,40 @@
-#EXTINF:-1 tvg-logo="https://img.monomax.me/c2U_G6tzKWj9h8NFFaS9QRmj9TI=/0x630/dspmybbtch7bd.cloudfront.net/matches/GBMgGgrnha5PfvUiKFzt6PRSBbHcV4cURtzcFtaB.png" group-title="พรีเมียร์ลีก อังกฤษ",เอฟเวอร์ตัน vs ฟูแล่ม
-#EXTVLCOPT:http-user-agent=Monomax/8.11.6 (AQUOS SM-E076B, Android 15)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"EhDlfY9zhZlBiz9Xwn6+2fmzSOPclZsG":"98b0e668ccdf1aec370c33a907ac6963:af80d84147b56ba89feef545a278ffc2"}
-https://live-mono29.monomax.me/Live1/dash/index.mpd
+#EXTM3U
 
-#EXTINF:-1 tvg-logo="https://img.monomax.me/1W2EmYKnT2kDqO0YobErDvuQSTg=/0x630/dspmybbtch7bd.cloudfront.net/matches/Lt9j74vQ1EZ8pbtU0BLRNdgblv4tfSSlhsRX8prD.png" group-title="พรีเมียร์ลีก อังกฤษ",แมนเชสเตอร์ ซิตี้ v ฮัลล์ ซิตี้ 
+#EXTINF:-1 tvg-logo="https://img.monomax.me/q_65WBo6dL8YHwJkhOJbBvarX9g=/0x630/dspmybbtch7bd.cloudfront.net/matches/vxYIdouBzmd5G3ap328nG14rzbEtyxyHy5t3oiie.png" group-title="พรีเมียร์ลีก อังกฤษ",แมนเชสเตอร์ ซิตี้ v ฮัลล์ ซิตี้ 720
 #EXTVLCOPT:http-user-agent=Monomax/8.11.6 (AQUOS SM-E076B, Android 15)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"b4615eefe07b8cdc192a40b1d61881f9":"a685e7b7d645d76a5e1944577b5eade4","fe9ae898b526fa0baf41122e5189e644":"9804d43ce5cc2e15b078b68f570baf1c","cfe92599c5470ca692a1d700102a3d08":"c2ed86f8728b1bf7b774cf0d253ec6a0"}
 https://abcxuxmaaaaaaaamaaaaaaaaaaaaa.live-sport-6.monomax.me/dash/index.mpd
+
+
+#EXTINF:-1 tvg-logo="https://img.monomax.me/q_65WBo6dL8YHwJkhOJbBvarX9g=/0x630/dspmybbtch7bd.cloudfront.net/matches/vxYIdouBzmd5G3ap328nG14rzbEtyxyHy5t3oiie.png" group-title="พรีเมียร์ลีก อังกฤษ",แมนเชสเตอร์ ซิตี้ v ฮัลล์ ซิตี้ 1080
+#EXTVLCOPT:http-user-agent=Monomax/8.11.6 (AQUOS SM-E076B, Android 15)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=83a98fe63750a3f7ec84ed9540ef947e:4ee84d5787dfe30e7989bae402c4f7d4,cfe92599c5470ca692a1d700102a3d08:c2ed86f8728b1bf7b774cf0d253ec6a0
+https://abbxavfaaaaaaaamaaaaaaaaaaaaa.live-sport-6.monomax.me/dash/index.mpd
+
+
+#EXTINF:-1 tvg-logo="https://img.monomax.me/eG-QmJxX6_o2L8KyVligo8Tv1t0=/0x630/dspmybbtch7bd.cloudfront.net/matches/VOr5fU2d1QVyj81epAykN1lmLfYAPPZwBcowcpZh.png" group-title="พรีเมียร์ลีก อังกฤษ",ลีดส์ ยูไนเต็ด v ฟูแล่ม 1080
+#EXTVLCOPT:http-user-agent=Monomax/8.11.6 (AQUOS SM-E076B, Android 15)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6af3f768a68791adaa007cb3c0763dad:de92e0e637ac098efe916b20061daabb,8f6eaf82f76074b3412cc9320fedac52:c7ae64b53fa9aaf7f430cb5f85590649,93f8ea0c5611e6b9db0682bc7e3f99a2:dcea9bc0e7934047fef9d4b1d7aaadca,f7cd36d9e264db96ffa5b115a0b57465:a6ec02a50a437af1db58d34eea20a69e
+https://ak-live-sport-5.monomax.me/sports5/dash/index.mpd
+
+#EXTINF:-1 tvg-logo="https://img.monomax.me/eG-QmJxX6_o2L8KyVligo8Tv1t0=/0x630/dspmybbtch7bd.cloudfront.net/matches/VOr5fU2d1QVyj81epAykN1lmLfYAPPZwBcowcpZh.png" group-title="พรีเมียร์ลีก อังกฤษ",ลีดส์ ยูไนเต็ด v ฟูแล่ม 720
+#EXTVLCOPT:http-user-agent=Monomax/8.11.6 (AQUOS SM-E076B, Android 15)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"1269bf0748e9765441acfc2161f096c9":"940e98334664ac49c6d450ac0255bfab","6af3f768a68791adaa007cb3c0763dad":"de92e0e637ac098efe916b20061daabb","d60c8519de97e9c42f5076f7f7660396":"df0269bcada16d0517ea33b6c4319cba"}
+https://ak-live-sport-5.monomax.me/sports5/dash/index.mpd
+
+
+#EXTINF:-1 tvg-logo="https://img.monomax.me/vFkrzFZh6UdcFhHAOO8Bb9Pz1E0=/0x630/dspmybbtch7bd.cloudfront.net/matches/pjd1ptYLnZr0nzfDw60qgrOw3H6jvQDAPlFV34jJ.png" group-title="พรีเมียร์ลีก อังกฤษ",บอร์นมัธ v โคเวนทรี ซิตี้ 1080
+#EXTVLCOPT:http-user-agent=Monomax/8.11.6 (AQUOS SM-E076B, Android 15)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8f6eaf82f76074b3412cc9320fedac52:c7ae64b53fa9aaf7f430cb5f85590649,f7cd36d9e264db96ffa5b115a0b57465:a6ec02a50a437af1db58d34eea20a69e
+https://abbxavfaaaaaaaamaaaaaaaaaaaaa.live-sport-4.monomax.me/dash/index.mpd
+
+#EXTINF:-1 tvg-logo="https://img.monomax.me/vFkrzFZh6UdcFhHAOO8Bb9Pz1E0=/0x630/dspmybbtch7bd.cloudfront.net/matches/pjd1ptYLnZr0nzfDw60qgrOw3H6jvQDAPlFV34jJ.png" group-title="พรีเมียร์ลีก อังกฤษ",บอร์นมัธ v โคเวนทรี ซิตี้ 720
+#EXTVLCOPT:http-user-agent=Monomax/8.11.6 (AQUOS SM-E076B, Android 15)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"0324ef333970e15265eb95203b6a750b":"33366715d001ece2f464ef2393f9e3f9","8df65b1aa08a6f8741d182c708ae3939":"1ef233d26b26d1c1fc2badc0d4b56b9a","f7cd36d9e264db96ffa5b115a0b57465":"a6ec02a50a437af1db58d34eea20a69e"}
+https://abbxavfaaaaaaaamaaaaaaaaaaaaa.live-sport-4.monomax.me/dash/index.mpd
