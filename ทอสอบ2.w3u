@@ -1,8 +1,7 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://img.monomax.me/1idDeT7hFCAUvI3t5_vDrU7uOs8=/0x630/dspmybbtch7bd.cloudfront.net/matches/ybNACugRScfp1Co8hffriyzOiWwmUEAeaHfMRp1W.png" group-title="พรีเมียร์ลีก อังกฤษ",ลิเวอร์พูล v ท็อตแน่ม ฮ็อทสเปอร์ 10801
+#EXTINF:-1 tvg-logo="https://img.monomax.me/1idDeT7hFCAUvI3t5_vDrU7uOs8=/0x630/dspmybbtch7bd.cloudfront.net/matches/ybNACugRScfp1Co8hffriyzOiWwmUEAeaHfMRp1W.png" group-title="พรีเมียร์ลีก อังกฤษ",ลิเวอร์พูล v ท็อตแน่ม ฮ็อทสเปอร์ 1080
 #EXTVLCOPT:http-user-agent=Monomax/8.11.6 (AQUOS SM-E076B, Android 15)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9e6b2504e883ef4605fb7e2107a76702:42f90d18d7641c262dceb298760ebf6d
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"nmslBOiD70YF+34hB6dnAg","k":"QvkNGNdkHCYtzrKYdg6/bQ"},{"kty":"oct","kid":"tyxloJiG5hMCmgxfS0nx8Q","k":"ClNz18/L4q9SEZ6CDR1GMw"},{"kty":"oct","kid":"bGfBW25m9f00tn/+a5Nuyg","k":"RDTg9qCE1X5aMzWDv2bLWQ"}]}
 https://abcxuexaaaaaaaamaaaaaaaaaaaaa.live-sport-13.monomax.me/sports13/dash/index.mpd
-
