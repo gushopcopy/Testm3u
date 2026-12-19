@@ -7,5 +7,5 @@ https://live-mono29.monomax.me/Live1/dash/index.mpd
 #EXTINF:-1 tvg-logo="https://img.monomax.me/1W2EmYKnT2kDqO0YobErDvuQSTg=/0x630/dspmybbtch7bd.cloudfront.net/matches/Lt9j74vQ1EZ8pbtU0BLRNdgblv4tfSSlhsRX8prD.png" group-title="พรีเมียร์ลีก อังกฤษ",นิวคาสเซิ่ล vs ซันเดอร์แลนด์
 #EXTVLCOPT:http-user-agent=Monomax/8.11.6 (AQUOS SM-E076B, Android 15)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"EhDFCnYSfaiYHBOCbFX0bfPUSOPclZsG":"c50a76127da8981c13826c55f46df3d4:ab44c7d9369cfa8fc85508fe68aad8c2","--key fe9ae898b526fa0baf41122e5189e644:5a1cc5e5cb16eada4fec946241fd4173"}
+#KODIPROP:inputstream.adaptive.license_key={"EhDFCnYSfaiYHBOCbFX0bfPUSOPclZsG":"c50a76127da8981c13826c55f46df3d4:ab44c7d9369cfa8fc85508fe68aad8c2","fe9ae898b526fa0baf41122e5189e644:5a1cc5e5cb16eada4fec946241fd4173"}
 https://abcxuxmaaaaaaaamaaaaaaaaaaaaa.live-sport-12.monomax.me/sports12/dash/index.mpd
