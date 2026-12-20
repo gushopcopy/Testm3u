@@ -3,12 +3,6 @@
 #EXTINF:-1 tvg-logo="https://img.monomax.me/1idDeT7hFCAUvI3t5_vDrU7uOs8=/0x630/dspmybbtch7bd.cloudfront.net/matches/ybNACugRScfp1Co8hffriyzOiWwmUEAeaHfMRp1W.png" group-title="พรีเมียร์ลีก อังกฤษ",ลิเวอร์พูล v ท็อตแน่ม ฮ็อทสเปอร์ 720
 #EXTVLCOPT:http-user-agent=Monomax/8.11.6 (AQUOS SM-E076B, Android 15)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"6c67c15b6e66f5fd34b67ffe6b936eca":"4434e0f6a084d57e5a333583bf66cb59","b72c65a09886e613029a0c5f4b49f1f1":"0a5373d7cfcbe2af52119e820d1d4633","42f90d18d7641c262dceb298760ebf6d":"9e6b2504e883ef4605fb7e2107a76702"}
-https://abcxuexaaaaaaaamaaaaaaaaaaaaa.live-sport-13.monomax.me/sports13/dash/index.mpd
+#KODIPROP:inputstream.adaptive.license_key={"4b606ef223c494ba7c285c199862abaa":"da39b67237d615a2fe6830087012ffc5","6a045a62b0e75bfe2d5ca3c94d3e413d":"b0afc06cf96b7c8c765e73c212e599e9","f2c494fa9968b6b2843f8f8b2084e585":"b50603c94d21b33ab6075a253eac86e1"}
+https://live-sport-1.monomax.me/dash/index.mpd
 
-
-#EXTINF:-1 tvg-logo="https://img.monomax.me/1idDeT7hFCAUvI3t5_vDrU7uOs8=/0x630/dspmybbtch7bd.cloudfront.net/matches/ybNACugRScfp1Co8hffriyzOiWwmUEAeaHfMRp1W.png" group-title="พรีเมียร์ลีก อังกฤษ",ลิเวอร์พูล v ท็อตแน่ม ฮ็อทสเปอร์ 1080
-#EXTVLCOPT:http-user-agent=Monomax/8.11.6 (AQUOS SM-E076B, Android 15)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"nmslBOiD70YF+34hB6dnAg","k":"QvkNGNdkHCYtzrKYdg6/bQ"},{"kty":"oct","kid":"tyxloJiG5hMCmgxfS0nx8Q","k":"ClNz18/L4q9SEZ6CDR1GMw"},{"kty":"oct","kid":"bGfBW25m9f00tn/+a5Nuyg","k":"RDTg9qCE1X5aMzWDv2bLWQ"}]}
-https://abcxuexaaaaaaaamaaaaaaaaaaaaa.live-sport-13.monomax.me/sports13/dash/index.mpd
