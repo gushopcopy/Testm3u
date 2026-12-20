@@ -6,3 +6,8 @@
 #KODIPROP:inputstream.adaptive.license_key={"4b606ef223c494ba7c285c199862abaa":"da39b67237d615a2fe6830087012ffc5","6a045a62b0e75bfe2d5ca3c94d3e413d":"b0afc06cf96b7c8c765e73c212e599e9","f2c494fa9968b6b2843f8f8b2084e585":"b50603c94d21b33ab6075a253eac86e1"}
 https://live-sport-1.monomax.me/dash/index.mpd
 
+
+#EXTINF:-1 tvg-id="channel1" group-title="SPORT",SPORT HD 1
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.24B156 (iPhone; U; CPU OS 27_2_1 like Mac OS X; th_th)
+#EXTVLCOPT:http-referrer=live-thaileague.monomax.me
+https://live-thaileague.monomax.me/channel1/hls/index_1080p25.m3u8
