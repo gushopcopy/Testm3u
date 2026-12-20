@@ -1,13 +1,21 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://img.monomax.me/1idDeT7hFCAUvI3t5_vDrU7uOs8=/0x630/dspmybbtch7bd.cloudfront.net/matches/ybNACugRScfp1Co8hffriyzOiWwmUEAeaHfMRp1W.png" group-title="พรีเมียร์ลีก อังกฤษ",ลิเวอร์พูล v ท็อตแน่ม ฮ็อทสเปอร์ 720
+#EXTINF:-1 tvg-logo="https://img.monomax.me/ImqG_ZBezPe3A44s9RHiTneMAwU=/0x630/dspmybbtch7bd.cloudfront.net/matches/H0Y6gDnA2ybw7odUAPNX3wOTbjpFqrHpVXIXeloQ.png" group-title="พรีเมียร์ลีก อังกฤษ",ไบรท์ตัน v อิปสวิช ทาวน์
 #EXTVLCOPT:http-user-agent=Monomax/8.11.6 (AQUOS SM-E076B, Android 15)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"4b606ef223c494ba7c285c199862abaa":"da39b67237d615a2fe6830087012ffc5","6a045a62b0e75bfe2d5ca3c94d3e413d":"b0afc06cf96b7c8c765e73c212e599e9","f2c494fa9968b6b2843f8f8b2084e585":"b50603c94d21b33ab6075a253eac86e1"}
-https://live-sport-1.monomax.me/dash/index.mpd
+#KODIPROP:inputstream.adaptive.license_key={"2a0e6f95221c653c3f429b4e5bf6e62d":"25c0b8cb7c1ab47a6872b662ab647107","fee8baea7d70770a913aa29b2bd3a2c2":"076d685f29d3413089b500492fce6b24","c386ff9c43c197f395baf32bea8975bd":"8e0c75028abaa4a2a62b68422c7119e4"}
+https://abcxuxmaaaaaaaamaaaaaaaaaaaaa.live-sport-3.monomax.me/sports3/dash/index.mpd
 
 
-#EXTINF:-1 tvg-id="channel1" group-title="SPORT",SPORT HD 1
-#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.24B156 (iPhone; U; CPU OS 27_2_1 like Mac OS X; th_th)
-#EXTVLCOPT:http-referrer=live-thaileague.monomax.me
-https://live-thaileague.monomax.me/channel1/hls/index_1080p25.m3u8
+#EXTINF:-1 tvg-logo="https://img.monomax.me/HwG7OvKhq67_Td4R-HSmIZWtC6E=/0x630/dspmybbtch7bd.cloudfront.net/matches/5nSg6Y976SBcpel8PC4jezZC6wHd0yISCfW8wQSB.png" group-title="พรีเมียร์ลีก อังกฤษ",น็อตติงแฮม ฟอเรสต์ v เอฟเวอร์ตัน
+#EXTVLCOPT:http-user-agent=Monomax/8.11.6 (AQUOS SM-E076B, Android 15)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"49b31776d5d27ddd0cb02dd021d13838":"f830b2dcc1735b33457ff32ae2175e94","c8fdc13ae070700e03e0ec4b09219ae7":"509243525999d5ba88f4b9eeb471c0ed","f286c912252ff992a44d8216199f13f6":"9390dcb4674c69ad6edc41be253790fd"}
+https://abcxuxmaaaaaaaamaaaaaaaaaaaaa.live-sport-7.monomax.me/dash/index.mpd
+
+
+#EXTINF:-1 tvg-logo="https://img.monomax.me/Ob6Mpd3qy5pmgieJRI0epMp0ww0=/0x630/dspmybbtch7bd.cloudfront.net/matches/ROc8MndUlGsYCIdo7IovUnETNGZ6FfzC4b7sD1dz.png" group-title="พรีเมียร์ลีก อังกฤษ",ซันเดอร์แลนด์ v คริสตัล พาเลซ
+#EXTVLCOPT:http-user-agent=Monomax/8.11.6 (AQUOS SM-E076B, Android 15)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"3bcaa30a7d24e5e645e76609a000021f":"155ad5aef08ab9b23f7328c5bbeae801","5a50db39586e2f3beb74e8e8fc7ec27a":"de603b7394700394e8d237de5d7f63fb","df9b707b386e84e9b04303b6c57355ee":"831870f56739a7837ebbb5631c526820"}
+https://abcxuexaaaaaaaamaaaaaaaaaaaaa.live-sport-4.monomax.me/dash/index.mpd
