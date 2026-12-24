@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1, Channel 129128
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=3000
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+http://tv.cloudcdn.me:80/live.ts?channelId=129128&uid=757&deviceMac=00:1A:79:04:55:C4
